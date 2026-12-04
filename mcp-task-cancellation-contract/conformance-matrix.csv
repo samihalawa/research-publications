@@ -1,0 +1,13 @@
+profile,race,transport,normative_expectation,safe_client_action
+core_2025_11_25,still_working,ack_received,"cancelled task response required; cancellation state is terminal","record cancelled task state; do not infer external side-effect rollback"
+core_2025_11_25,still_working,ack_lost,"outcome unknown because response was lost","retain task ID; reconcile with tasks/get if available; do not replay the original write"
+core_2025_11_25,completed_before_cancel,ack_received,"receiver must reject cancellation of terminal task with -32602","read terminal task/result if available; do not relabel as cancelled"
+core_2025_11_25,completed_before_cancel,ack_lost,"outcome unknown because response was lost","retain task ID; reconcile with tasks/get if available; do not replay the original write"
+core_2025_11_25,failed_before_cancel,ack_received,"receiver must reject cancellation of terminal task with -32602","read terminal task/result if available; do not relabel as cancelled"
+core_2025_11_25,failed_before_cancel,ack_lost,"outcome unknown because response was lost","retain task ID; reconcile with tasks/get if available; do not replay the original write"
+extension_2026_07_28,still_working,ack_received,"empty acknowledgement; task may remain working or finish as completed/failed/cancelled","record cancellation request acknowledged, not execution stopped; retain/reconcile task ID"
+extension_2026_07_28,still_working,ack_lost,"outcome unknown because acknowledgement was lost","retain task ID and reconcile; do not infer cancellation; do not replay the original write"
+extension_2026_07_28,completed_before_cancel,ack_received,"empty acknowledgement; task may remain working or finish as completed/failed/cancelled","record cancellation request acknowledged, not execution stopped; retain/reconcile task ID"
+extension_2026_07_28,completed_before_cancel,ack_lost,"outcome unknown because acknowledgement was lost","retain task ID and reconcile; do not infer cancellation; do not replay the original write"
+extension_2026_07_28,failed_before_cancel,ack_received,"empty acknowledgement; task may remain working or finish as completed/failed/cancelled","record cancellation request acknowledged, not execution stopped; retain/reconcile task ID"
+extension_2026_07_28,failed_before_cancel,ack_lost,"outcome unknown because acknowledgement was lost","retain task ID and reconcile; do not infer cancellation; do not replay the original write"
