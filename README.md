@@ -7,6 +7,7 @@ Research contact: [sami@samihalawa.com](mailto:sami@samihalawa.com).
 ## Manuscripts
 
 | Work | Type | Canonical citation | Files |
+| Cancellation Is Not Completion: A Version-Aware Client Contract for MCP Tasks | Technical report / specification analysis | [GitHub v1.0](mcp-task-cancellation-contract/paper.md) | [Paper](mcp-task-cancellation-contract/paper.md), [case study](mcp-task-cancellation-contract/case-study.md), [fixture](mcp-task-cancellation-contract/conformance.py), [CSV](mcp-task-cancellation-contract/conformance-matrix.csv), [BibTeX](mcp-task-cancellation-contract/citation.bib) |
 | --- | --- | --- | --- |
 | APOLO: An Inspectable Vision-Language Workflow for Medical-Image Research | Technical report | [10.5281/zenodo.23816586](https://doi.org/10.5281/zenodo.23816586) | [PDF](apolo-vision-language-technical-report.pdf), [HTML](apolo-vision-language-technical-report.html), [Markdown](apolo-vision-language-technical-report.md), [BibTeX](apolo-vision-language-technical-report.bib) |
 | FERMED: A Description-First Framework for Reviewable Medical Image Interpretation | Technical proposal and evaluation protocol | [10.5281/zenodo.23816667](https://doi.org/10.5281/zenodo.23816667) | [PDF](fermed-description-first-framework.pdf), [HTML](fermed-description-first-framework.html), [Markdown](fermed-description-first-framework.md), [BibTeX](fermed-description-first-framework.bib) |
