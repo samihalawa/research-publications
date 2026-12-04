@@ -27,7 +27,7 @@ def classify(profile, race, transport):
         return ("empty acknowledgement; task may remain working or finish as completed/failed/cancelled",
                 "record cancellation request acknowledged, not execution stopped; retain/reconcile task ID")
     return ("outcome unknown because acknowledgement was lost",
-            "retain task ID and reconcile; do not infer cancellation or replay the original write")
+            "retain task ID and reconcile; do not infer cancellation; do not replay the original write")
 
 def build():
     rows = []
