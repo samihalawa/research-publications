@@ -85,5 +85,10 @@
       "next_action": "No suitable community preprint server selected; avoid duplicate deposit before primary route."
     }
   ],
-  "credential_state": "The designated 1Password connector could not be invoked in this run; no credentials were read. The pasted Connect token is exposed in conversation content and should be rotated."
+  "credential_state": "The designated 1Password connector could not be invoked in this run; no credentials were read. The pasted Connect token is exposed in conversation content and should be rotated.",
+  "package_gaps": [
+    "Searchable PDF not generated or committed in this run; paper.md is the canonical editable source.",
+    "samihalawa.com source and manifest committed, but live deployment was not independently verified."
+  ],
+  "platform_access_note": "1Password Connect tool invocation was unavailable in this run. No account credentials were retrieved, no publication portal submission was attempted, and no new account was created."
 }
