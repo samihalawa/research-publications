@@ -1,0 +1,89 @@
+{
+  "work": "Cancellation Is Not Completion: A Version-Aware Client Contract for MCP Tasks",
+  "version": "1.0",
+  "date": "2026-12-04",
+  "type": "technical report / specification analysis",
+  "doi": null,
+  "author": "Sami Halawa Ribas",
+  "affiliation": "Independent Researcher, Madrid, Spain",
+  "orcid": "0009-0002-2021-1983",
+  "evidence": {
+    "fixture": "12 normative scenarios generated; four assertions passed under Python 3",
+    "limits": "No live server, model, production, latency or duplicate-side-effect measurements"
+  },
+  "destinations": [
+    {
+      "platform": "GitHub",
+      "status": "published_verified",
+      "url": "https://github.com/samihalawa/research-publications/tree/main/mcp-task-cancellation-contract",
+      "verification": "Research package files committed; source and fixture read back."
+    },
+    {
+      "platform": "samihalawa.com",
+      "status": "source_committed_deployment_unverified",
+      "url": "https://samihalawa.com/blog/mcp-task-cancellation-contract",
+      "verification": "Case-study markdown and blog index committed; public deployment not yet verified."
+    },
+    {
+      "platform": "Zenodo",
+      "status": "not_submitted",
+      "next_action": "No authenticated API/session available; no DOI reserved or created."
+    },
+    {
+      "platform": "arXiv",
+      "status": "not_submitted",
+      "next_action": "Verify active cs.SE/cs.AI endorsement and account; no submission receipt."
+    },
+    {
+      "platform": "TechRxiv",
+      "status": "not_submitted",
+      "next_action": "Account/session and current eligibility not verified."
+    },
+    {
+      "platform": "Figshare",
+      "status": "not_submitted",
+      "next_action": "Account/session not verified; confirm terms for personal non-commercial research."
+    },
+    {
+      "platform": "Research Square",
+      "status": "not_submitted",
+      "next_action": "Account/session and eligibility not verified."
+    },
+    {
+      "platform": "Preprints.org",
+      "status": "not_submitted",
+      "next_action": "Account/session and current format/screening eligibility not verified."
+    },
+    {
+      "platform": "OpenReview",
+      "status": "not_submitted",
+      "next_action": "No appropriate active venue selected; profile activation not verified."
+    },
+    {
+      "platform": "JOSS",
+      "status": "ineligible_for_current_fixture",
+      "next_action": "This is a small normative fixture, not substantial mature research software."
+    },
+    {
+      "platform": "ORCID",
+      "status": "citation_not_added",
+      "next_action": "ORCID record not accessed in this run."
+    },
+    {
+      "platform": "Google Scholar",
+      "status": "indexing_not_verified",
+      "next_action": "A public crawlable PDF and metadata are needed; indexing is not guaranteed."
+    },
+    {
+      "platform": "PubMed",
+      "status": "not_applicable",
+      "next_action": "Index only, not a direct-upload destination; subject is not biomedical research."
+    },
+    {
+      "platform": "OSF",
+      "status": "not_submitted",
+      "next_action": "No suitable community preprint server selected; avoid duplicate deposit before primary route."
+    }
+  ],
+  "credential_state": "The designated 1Password connector could not be invoked in this run; no credentials were read. The pasted Connect token is exposed in conversation content and should be rotated."
+}
