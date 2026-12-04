@@ -1,0 +1,11 @@
+{
+  "fixture_type": "normative specification-derived enumeration",
+  "run_date": "2026-12-04",
+  "rows": 12,
+  "profiles": ["core_2025_11_25", "extension_2026_07_28"],
+  "races": ["still_working", "completed_before_cancel", "failed_before_cancel"],
+  "transport_outcomes": ["ack_received", "ack_lost"],
+  "assertions": 4,
+  "passed": true,
+  "not_measured": ["server conformance", "model behaviour", "production incidence", "latency", "duplicate side effects"]
+}
