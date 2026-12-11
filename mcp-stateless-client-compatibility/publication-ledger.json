@@ -5,7 +5,18 @@
   "doi": null,
   "repository": "https://github.com/samihalawa/research-publications/tree/main/mcp-stateless-client-compatibility",
   "destinations": {
-    "GitHub": "published via repository file commits; verify commit links",
+    "GitHub": {
+      "status": "published_verified",
+      "url": "https://github.com/samihalawa/research-publications/tree/main/mcp-stateless-client-compatibility",
+      "commits": [
+        "558492a247ec2d270269f26158b6bf3cef7ef86c",
+        "0919db8011506b8ec5817840807beda97d48d049",
+        "3fd80082815ace159d6db66877acb8921da917a9",
+        "582db25760ce4d66d147e40ca045d66c5433bcef",
+        "302068a469b35a4e5b965387f5a0cf4373403c7e"
+      ],
+      "verification": "GitHub create-file API confirmed commits; subsequent fetch/read-back pending"
+    },
     "website": "not deployed; case-study source ready",
     "Zenodo": "not submitted; publisher credentials/session not verified",
     "arXiv": "not submitted; account and category/endorsement eligibility not verified",
@@ -18,6 +29,20 @@
     "JOSS": "not applicable; report is not a mature software package",
     "ORCID": "citation not added; authenticated profile access not verified",
     "GoogleScholar": "indexing not verified; no direct upload",
-    "PubMed": "not applicable; indexing service, not direct submission"
-  }
+    "PubMed": "not applicable; indexing service, not direct submission",
+    "Website": {
+      "status": "source_committed_deployment_unverified",
+      "url": "https://samihalawa.com/blog/mcp-stateless-client-compatibility",
+      "commits": [
+        "ea6fbe9f5a6d1d698630df601a435f3b83a5ff4c",
+        "ca7d33619da58a2994b31446421beb9f30b45bc1"
+      ],
+      "next_action": "Check live deployment and article URL"
+    },
+    "PDF": {
+      "status": "not_generated",
+      "next_action": "Generate searchable PDF from paper.md and add to canonical repository"
+    }
+  },
+  "last_updated": "2026-12-11"
 }
