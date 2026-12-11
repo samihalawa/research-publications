@@ -1,0 +1,23 @@
+{
+  "title": "Migrating MCP Clients Across the 2025-11-25 and 2026-07-28 Protocol Generations",
+  "version": "1.0",
+  "date": "2026-12-11",
+  "doi": null,
+  "repository": "https://github.com/samihalawa/research-publications/tree/main/mcp-stateless-client-compatibility",
+  "destinations": {
+    "GitHub": "published via repository file commits; verify commit links",
+    "website": "not deployed; case-study source ready",
+    "Zenodo": "not submitted; publisher credentials/session not verified",
+    "arXiv": "not submitted; account and category/endorsement eligibility not verified",
+    "TechRxiv": "not submitted; account/access not verified",
+    "Figshare": "not submitted; account/API access not verified",
+    "ResearchSquare": "not submitted; account and eligibility not verified",
+    "PreprintsOrg": "not submitted; account and source-format policy not verified",
+    "OpenReview": "not submitted; venue/profile eligibility not verified",
+    "OSF": "not submitted; account/API access not verified",
+    "JOSS": "not applicable; report is not a mature software package",
+    "ORCID": "citation not added; authenticated profile access not verified",
+    "GoogleScholar": "indexing not verified; no direct upload",
+    "PubMed": "not applicable; indexing service, not direct submission"
+  }
+}
